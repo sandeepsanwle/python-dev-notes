@@ -246,7 +246,8 @@ Track your journey! Full checklist lives in **[PROGRESS.md](./PROGRESS.md)**. Qu
 ## 📖 How to Use This Repo
 
 - 🔍 **Browse by folder** — each folder has its own `README.md` acting as a mini table of contents.
-- 📝 **Read top-to-bottom** — topic notes are self-contained.
+- 🔢 **Follow the numbers** — in each core folder, study `01-…` through `NN-…` in order (see topic tables in each `README.md`).
+- 📝 **Read top-to-bottom** — topic notes are self-contained and link to previous/next topics.
 - 💻 **Type the code** — don't copy-paste; muscle memory matters.
 - 🔁 **Revisit cheat sheets** — quick revision before interviews.
 - ⭐ **Star the repo** — to bookmark and support the project.

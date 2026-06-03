@@ -10,27 +10,27 @@
 
 | # | Topic | File |
 | --- | --- | --- |
-| 01 | Variables | [variables.md](./variables.md) |
-| 02 | Data Types | [data-types.md](./data-types.md) |
-| 03 | Strings | [strings.md](./strings.md) |
-| 04 | Lists | [lists.md](./lists.md) |
-| 05 | Tuples | [tuples.md](./tuples.md) |
-| 06 | Sets | [sets.md](./sets.md) |
-| 07 | Dictionaries | [dictionaries.md](./dictionaries.md) |
-| 08 | Operators | [operators.md](./operators.md) |
-| 09 | Conditions | [conditions.md](./conditions.md) |
-| 10 | Loops | [loops.md](./loops.md) |
-| 11 | Functions | [functions.md](./functions.md) |
-| 12 | Arguments | [arguments.md](./arguments.md) |
-| 13 | Scope | [scope.md](./scope.md) |
-| 14 | Modules | [modules.md](./modules.md) |
-| 15 | Packages | [packages.md](./packages.md) |
-| 16 | File Handling | [file-handling.md](./file-handling.md) |
-| 17 | Exception Handling | [exception-handling.md](./exception-handling.md) |
-| 18 | List Comprehension | [list-comprehension.md](./list-comprehension.md) |
-| 19 | Lambda Functions | [lambda-functions.md](./lambda-functions.md) |
-| 20 | Iterators | [iterators.md](./iterators.md) |
-| 21 | Generators | [generators.md](./generators.md) |
+| 01 | Variables | [01-variables.md](./01-variables.md) |
+| 02 | Data Types | [02-data-types.md](./02-data-types.md) |
+| 03 | Strings | [03-strings.md](./03-strings.md) |
+| 04 | Lists | [04-lists.md](./04-lists.md) |
+| 05 | Tuples | [05-tuples.md](./05-tuples.md) |
+| 06 | Sets | [06-sets.md](./06-sets.md) |
+| 07 | Dictionaries | [07-dictionaries.md](./07-dictionaries.md) |
+| 08 | Operators | [08-operators.md](./08-operators.md) |
+| 09 | Conditions | [09-conditions.md](./09-conditions.md) |
+| 10 | Loops | [10-loops.md](./10-loops.md) |
+| 11 | Functions | [11-functions.md](./11-functions.md) |
+| 12 | Arguments | [12-arguments.md](./12-arguments.md) |
+| 13 | Scope | [13-scope.md](./13-scope.md) |
+| 14 | Modules | [14-modules.md](./14-modules.md) |
+| 15 | Packages | [15-packages.md](./15-packages.md) |
+| 16 | File Handling | [16-file-handling.md](./16-file-handling.md) |
+| 17 | Exception Handling | [17-exception-handling.md](./17-exception-handling.md) |
+| 18 | List Comprehension | [18-list-comprehension.md](./18-list-comprehension.md) |
+| 19 | Lambda Functions | [19-lambda-functions.md](./19-lambda-functions.md) |
+| 20 | Iterators | [20-iterators.md](./20-iterators.md) |
+| 21 | Generators | [21-generators.md](./21-generators.md) |
 
 ## 🎯 Learning Goal
 
@@ -49,6 +49,9 @@ flowchart LR
     G --> H[Comprehensions, Lambdas]
     H --> I[Iterators & Generators]
 ```
+
+> **Tip:** Always follow the **#** column (01 → 21). Learn **Conditions** and **Loops** before **Functions**; **Functions** before **Arguments**; **Iterators** and **Generators** last in this section.
+
 
 ---
 

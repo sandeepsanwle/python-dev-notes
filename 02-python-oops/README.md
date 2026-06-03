@@ -10,18 +10,18 @@
 
 | # | Topic | File |
 | --- | --- | --- |
-| 01 | Class | [class.md](./class.md) |
-| 02 | Object | [object.md](./object.md) |
-| 03 | Constructor | [constructor.md](./constructor.md) |
-| 04 | Inheritance | [inheritance.md](./inheritance.md) |
-| 05 | Polymorphism | [polymorphism.md](./polymorphism.md) |
-| 06 | Abstraction | [abstraction.md](./abstraction.md) |
-| 07 | Encapsulation | [encapsulation.md](./encapsulation.md) |
-| 08 | Method Overriding | [method-overriding.md](./method-overriding.md) |
-| 09 | Method Overloading | [method-overloading.md](./method-overloading.md) |
-| 10 | Static Methods | [static-methods.md](./static-methods.md) |
-| 11 | Class Methods | [class-methods.md](./class-methods.md) |
-| 12 | SOLID Principles | [solid-principles.md](./solid-principles.md) |
+| 01 | Class | [01-class.md](./01-class.md) |
+| 02 | Object | [02-object.md](./02-object.md) |
+| 03 | Constructor | [03-constructor.md](./03-constructor.md) |
+| 04 | Inheritance | [04-inheritance.md](./04-inheritance.md) |
+| 05 | Polymorphism | [05-polymorphism.md](./05-polymorphism.md) |
+| 06 | Abstraction | [06-abstraction.md](./06-abstraction.md) |
+| 07 | Encapsulation | [07-encapsulation.md](./07-encapsulation.md) |
+| 08 | Method Overriding | [08-method-overriding.md](./08-method-overriding.md) |
+| 09 | Method Overloading | [09-method-overloading.md](./09-method-overloading.md) |
+| 10 | Static Methods | [10-static-methods.md](./10-static-methods.md) |
+| 11 | Class Methods | [11-class-methods.md](./11-class-methods.md) |
+| 12 | SOLID Principles | [12-solid-principles.md](./12-solid-principles.md) |
 
 ## 🎯 The Four Pillars of OOP
 
@@ -37,6 +37,22 @@ mindmap
     Polymorphism
       One interface, many forms
 ```
+
+
+## 🗺️ Suggested Order
+
+```mermaid
+flowchart LR
+    A[Class & Object] --> B[Constructor]
+    B --> C[Inheritance]
+    C --> D[Polymorphism & Abstraction]
+    D --> E[Encapsulation]
+    E --> F[Overriding & Overloading]
+    F --> G[Static & Class Methods]
+    G --> H[SOLID Principles]
+```
+
+> Study topics **01 → 12** in order. Learn **Class** and **Object** before **Constructor**; master **Inheritance** before **Polymorphism**.
 
 ---
 
